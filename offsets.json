@@ -4,7 +4,7 @@
   "World": "0x78",
   "OwningGameInstance": "0x258",
   "GameState": "0x1E0",
-  "CachedViewInfoRenderedLastFrame": "0x180",
+  "CachedViewInfoRenderedLastFrame": "0x190",
   "Levels": "0x1F8",
   "LevelActors": "0x130",
   "bAlreadySearched": "0xD32",
